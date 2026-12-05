@@ -12,6 +12,6 @@
       ansible.builtin.assert:
         that:
           - >-
-            'nfs-server' in services or 'nfs-kernel-server' in services or 'nfs' in services or
-            'nfs-server.service' in services or 'nfs-kernel-server.service' in services or 'nfs.service' in services
+            'nfs-server' in ansible_facts['services'] or 'nfs-kernel-server' in ansible_facts['services'] or 'nfs' in ansible_facts['services'] or
+            'nfs-server.service' in ansible_facts['services'] or 'nfs-kernel-server.service' in ansible_facts['services'] or 'nfs.service' in ansible_facts['services']
         quiet: true
